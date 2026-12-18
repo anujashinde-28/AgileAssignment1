@@ -13,4 +13,4 @@ approvals,and track leave balances and attendence without manual paperwork.
 - HTML
 ## Branching Strategy
 - main: stable code
-- feature branches:individual features
+- feature branches:Login
